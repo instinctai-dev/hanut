@@ -54,7 +54,6 @@ export function AreaChart({ data, format }: { data: Array<{ date: string; value:
       </svg>
       <div className="chart__labels">
         <span>{shortDate(data[0].date, lang)}</span>
-        <span className="muted">{format ? format(max) : max}</span>
         <span>{shortDate(data[data.length - 1].date, lang)}</span>
       </div>
     </div>

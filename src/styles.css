@@ -158,8 +158,8 @@ html[lang='en'] .brand__sub { text-transform: uppercase; letter-spacing: .16em; 
 .nav a:hover { background: #eaefe8; }
 .nav a.active { color: var(--pine); background: var(--pine-50); font-weight: 600; }
 .header-tools { display: flex; align-items: center; gap: 8px; margin-inline-start: auto; }
-.mobile-only { display: none; }
-@media (max-width: 720px) { .mobile-only { display: inline-flex; } }
+.header-tools .mobile-only { display: none; }
+@media (max-width: 720px) { .header-tools .mobile-only { display: inline-flex; } }
 .icon-btn { position: relative; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
 .icon-btn:hover { border-color: var(--pine-300); }
 .cart-count { position: absolute; inset-block-start: -5px; inset-inline-end: -5px; min-width: 19px; height: 19px; padding-inline: 5px;
